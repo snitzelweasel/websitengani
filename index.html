@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rod Vince Tolosa - Personal Website</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>Rod Vince Tolosa</h1>
+            <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+                <span class="sun-icon">☀️</span>
+                <span class="moon-icon">🌙</span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <h1>Welcome to My Digital Space</h1>
+            <p>I'm Rod Vince Tolosa, and this is where I share my passions, interests, and creative journey.</p>
+            <div class="hero-subtitle">Exploring life through fitness, cinema, music, and meaningful connections</div>
+        </section>
+
+        <!-- Playlist Header -->
+        <div class="section-header">
+            <h2>🎵 My Playlist</h2>
+            <p class="section-intro">Discover the soundtrack to my life – a curated collection of songs that inspire, motivate, and move me.</p>
+            <div class="section-decoration">
+                <div class="decoration-line"></div>
+                <div class="decoration-dot"></div>
+                <div class="decoration-dot"></div>
+                <div class="decoration-dot"></div>
+                <div class="decoration-line"></div>
+            </div>
+        </div>
+
+        <section id="playlist" class="section">
+            <div class="playlist-controls">
+                <button id="add-song-btn" class="add-song-btn">🎵 Add Song</button>
+            </div>
+            <div id="playlist-container" class="playlist-container">
+                <p class="empty-playlist">No songs added yet. Click "Add Song" to get started!</p>
+            </div>
+        </section>
+
+        <!-- Interests Header -->
+        <div class="section-header">
+            <h2>✨ My Interests</h2>
+            <p class="section-intro">Explore the passions that shape my world – from physical wellness to cinematic adventures.</p>
+            <div class="section-decoration">
+                <div class="decoration-line"></div>
+                <div class="decoration-dot"></div>
+                <div class="decoration-dot"></div>
+                <div class="decoration-dot"></div>
+                <div class="decoration-line"></div>
+            </div>
+        </div>
+
+        <section id="hobbies" class="section">
+            <div class="hobbies-container">
+                <div class="hobby-item" onclick="openHobbyModal('fitness')">
+                    <div class="hobby-icon">💪</div>
+                    <h3>Fitness & Wellness</h3>
+                    <p class="hobby-brief">Strength training, cardio workouts, and maintaining a healthy lifestyle through consistent exercise routines.</p>
+                </div>
+                <div class="hobby-item" onclick="openHobbyModal('movies')">
+                    <div class="hobby-icon">🎬</div>
+                    <h3>Cinema & Storytelling</h3>
+                    <p class="hobby-brief">Exploring diverse film genres from action-packed adventures to thought-provoking dramas and sci-fi masterpieces.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="feedback">
+        <h2>Get in Touch</h2>
+        <form id="feedback-form" class="feedback-form">
+            <div class="form-group">
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" required>
+                <span class="error-message" id="email-error"></span>
+            </div>
+            <div class="form-group">
+                <label for="feedback">Your Message:</label>
+                <textarea id="feedback-text" name="feedback" rows="5" required></textarea>
+                <span class="error-message" id="feedback-error"></span>
+            </div>
+            <button type="submit">Send Message</button>
+        </form>
+    </footer>
+
+    <!-- Add Song Modal -->
+    <div id="add-song-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>🎵 Add New Song</h3>
+                <span class="close-modal">&times;</span>
+            </div>
+            <form id="add-song-form">
+                <div class="form-group">
+                    <label for="song-iframe">Spotify Embed Code:</label>
+                    <textarea id="song-iframe" name="iframe" rows="4" placeholder="Paste your Spotify iframe embed code here..." required></textarea>
+                    <span class="error-message" id="iframe-error"></span>
+                </div>
+                <div class="form-group">
+                    <label for="song-password">Password:</label>
+                    <input type="password" id="song-password" name="password" placeholder="Enter password to add song" required>
+                    <span class="error-message" id="password-error"></span>
+                </div>
+                <div class="modal-buttons">
+                    <button type="button" class="cancel-btn">Cancel</button>
+                    <button type="submit" class="add-btn">Add Song</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Image Modal -->
+    <div id="image-modal" class="image-modal">
+        <div class="image-modal-content">
+            <span class="close-image-modal">&times;</span>
+            <img id="modal-image" class="modal-image" src="" alt="">
+        </div>
+    </div>
+
+    <!-- Hobby Detail Modal -->
+    <div id="hobby-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="hobby-modal-title">Interest Details</h3>
+                <span class="close-hobby-modal">&times;</span>
+            </div>
+            <div class="hobby-modal-body">
+                <img id="hobby-modal-image" class="hobby-modal-image" src="" alt="">
+                <p id="hobby-modal-description">Description will appear here.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
